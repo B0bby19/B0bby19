@@ -3,9 +3,4 @@
 </p>
 
 <!-- SKILLS:START -->
-<h2>💻 Most Used Languages</h2>
-
-```text
-HTML  █████████████████████████  100.0 %
-```
 <!-- SKILLS:END -->
